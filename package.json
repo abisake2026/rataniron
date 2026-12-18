@@ -4,8 +4,8 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite public --host 127.0.0.1",
-    "build": "vite build public"
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build"
   },
   "dependencies": {
     "react": "^19.0.0",
